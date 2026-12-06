@@ -23,24 +23,24 @@ export const skills = [
 ]
 export const experience = [
   {
-    role: 'Full Stack Developer – AI Integration | NeuSpaarX Technologies Pvt. Ltd.',
-    period: 'November 2026 – Present',
+    role: "Full Stack Developer – AI Integration | NeuSpaarX Technologies Pvt. Ltd.",
+    period: "November 2026 – Present",
     points: [
-      'Learning and exploring AWS SES, CDN concepts, and Zoom CDN features.',
-      'Working on full-stack development and AI integration.',
+      "Exploring AWS SES, CDN concepts, and Zoom CDN features to understand cloud-based services and integrations.",
+      "Contributing to full-stack development activities and exploring AI integration in web applications.",
     ],
   },
   {
-    role: 'Freelance Frontend Developer – Project Support',
-    period: 'January 2025 – November 2026',
+    role: "Freelance Frontend Developer – Project Support",
+    period: "January 2025 – November 2026",
     points: [
-      'Assisted in developing frontend features for freelance web projects.',
-      'Built responsive and reusable UI components using React.js, HTML, CSS, and Bootstrap.',
-      'Integrated REST APIs for dynamic data handling.',
-      'Improved user interfaces based on project requirements.',
+      "Assisted in developing frontend features for freelance web projects.",
+      "Built responsive and reusable UI components using React.js, HTML, CSS, and Bootstrap.",
+      "Integrated REST APIs for dynamic data handling.",
+      "Improved user interfaces based on project requirements.",
     ],
   },
-]
+];
 const fs = ['React.js', 'Tailwind CSS', 'Redux Toolkit', 'Node.js', 'Express.js', 'MongoDB', 'REST APIs', 'JWT']
 export const projects = [
   {
