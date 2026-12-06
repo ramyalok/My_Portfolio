@@ -24,7 +24,7 @@ export default function Hero() {
         transition={{ duration: 0.6 }}
         className="relative"
       >
-        <p className="mb-4 text-sm font-medium tracking-wide text-accent">
+        <p className="mb-4 text-lg font-semibold tracking-wide text-accent">
           HELLO, I'M RAMYA K
         </p>
         <h1 className="text-4xl font-bold leading-tight tracking-tight sm:text-5xl">
@@ -37,7 +37,7 @@ export default function Hero() {
         </p>
         <ul className="mt-6 flex flex-wrap gap-2">
           {heroSkills.map((s) => (
-            <li key={s} className="badge">
+            <li key={s} className="badge text-sm sm:text-base">
               {s}
             </li>
           ))}

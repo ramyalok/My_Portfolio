@@ -1,6 +1,6 @@
 @tailwind base; @tailwind components; @tailwind utilities;
-:root{--bg:#0a0f1e;--card:rgba(255,255,255,.04);--line:rgba(255,255,255,.1);--fg:#e8ecf5;--muted:#93a0b8}
-:root.light{--bg:#f6f8fc;--card:rgba(15,23,42,.04);--line:rgba(15,23,42,.12);--fg:#0f172a;--muted:#546079}
+:root{--bg:#0a0f1e;--card:rgba(255,255,255,.04);--line:rgba(255,255,255,.1);--fg:#e8ecf5;--muted:#a1a1aa}
+:root.light{--bg:#f6f8fc;--card:rgba(15,23,42,.04);--line:rgba(15,23,42,.12);--fg:#0f172a;--muted:#52525b}
 html{scroll-behavior:smooth;scroll-padding-top:5rem}
 body{@apply bg-bg text-fg font-sans antialiased}
 :focus-visible{outline:2px solid #4f8cff;outline-offset:3px}
@@ -10,6 +10,6 @@ body{@apply bg-bg text-fg font-sans antialiased}
   .btn{@apply inline-flex items-center gap-2 rounded-full px-5 py-2.5 text-sm font-medium transition}
   .btn-primary{@apply btn bg-accent text-white hover:bg-violet}
   .btn-ghost{@apply btn border border-line hover:bg-card}
-  .badge{@apply rounded-full border border-line bg-card px-3 py-1 text-xs text-muted}
+  .badge{@apply rounded-full border border-line bg-card px-3 py-1.5 text-sm text-muted}
   .input{@apply w-full rounded-xl border border-line bg-card px-4 py-3 text-sm outline-none focus:border-accent}
 }

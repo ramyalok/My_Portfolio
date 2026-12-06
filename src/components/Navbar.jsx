@@ -15,11 +15,11 @@ export default function Navbar({ light, toggleTheme }) {
   return (
     <header className="fixed inset-x-0 top-0 z-40 border-b border-line bg-bg/80 backdrop-blur">
       <nav className="mx-auto flex h-16 max-w-6xl items-center justify-between px-5" aria-label="Main">
-        <a href="#home" className="text-lg font-semibold">{profile.name}</a>
+        <a href="#home" className="text-2xl font-semibold">{profile.name}</a>
         <ul className="hidden items-center gap-6 lg:flex">
           {nav.map((n) => (
             <li key={n}><a href={`#${n.toLowerCase()}`}
-              className={`text-sm transition hover:text-fg ${active === n.toLowerCase() ? 'text-accent' : 'text-muted'}`}
+              className={`text-base transition hover:text-fg ${active === n.toLowerCase() ? 'text-accent' : 'text-muted'}`}
               aria-current={active === n.toLowerCase() ? 'page' : undefined}>{n}</a></li>
           ))}
         </ul>
@@ -36,7 +36,7 @@ export default function Navbar({ light, toggleTheme }) {
       {open && (
         <ul className="border-t border-line bg-bg px-5 py-3 lg:hidden">
           {nav.map((n) => (
-            <li key={n}><a href={`#${n.toLowerCase()}`} onClick={() => setOpen(false)} className="block py-2 text-sm text-muted hover:text-fg">{n}</a></li>
+            <li key={n}><a href={`#${n.toLowerCase()}`} onClick={() => setOpen(false)} className="block py-2 text-base text-muted hover:text-fg">{n}</a></li>
           ))}
           <li><a href={profile.resume} download className="block py-2 text-sm text-accent">Download Resume</a></li>
         </ul>

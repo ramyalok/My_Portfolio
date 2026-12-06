@@ -24,7 +24,7 @@ function Modal({ p, onClose }) {
         <p className="mt-3 text-muted">{p.summary}</p>
         <h4 className="mt-5 text-sm font-medium">Features</h4>
         <ul className="mt-2 list-disc space-y-1 pl-5 text-sm text-muted">{p.features.map((f) => <li key={f}>{f}</li>)}</ul>
-        <ul className="mt-5 flex flex-wrap gap-2">{p.tech.map((t) => <li key={t} className="badge">{t}</li>)}</ul>
+        <ul className="mt-5 flex flex-wrap gap-2">{p.tech.map((t) => <li key={t} className="badge text-sm sm:text-base">{t}</li>)}</ul>
         <div className="mt-6 flex gap-3"><LinkBtn href={p.github} Icon={Github}>GitHub</LinkBtn><LinkBtn href={p.demo} Icon={ExternalLink}>Live Demo</LinkBtn></div>
       </div>
     </div>
@@ -64,7 +64,7 @@ export default function Projects() {
               <p className="mt-2 text-sm text-muted">{p.summary}</p>
               <ul className="mt-3 flex flex-wrap gap-2">
                 {p.tech.slice(0, 5).map((t) => (
-                  <li key={t} className="badge">
+                  <li key={t} className="badge text-sm sm:text-base">
                     {t}
                   </li>
                 ))}

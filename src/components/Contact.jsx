@@ -46,14 +46,14 @@ export default function Contact() {
   };
   const field = (k, label, props = {}) => (
     <div>
-      <label htmlFor={k} className="mb-1.5 block text-sm">
+      <label htmlFor={k} className="mb-1.5 block text-base">
         {label}
       </label>
       {k === "message" ? (
         <textarea
           id={k}
           rows={5}
-          className="input"
+          className="input text-base"
           value={f[k]}
           onChange={set(k)}
           aria-invalid={!!err[k]}
@@ -61,7 +61,7 @@ export default function Contact() {
       ) : (
         <input
           id={k}
-          className="input"
+          className="input text-base"
           value={f[k]}
           onChange={set(k)}
           aria-invalid={!!err[k]}
@@ -84,18 +84,18 @@ export default function Contact() {
     <Section id="contact" title="Let's Build Something Together">
       <div className="grid gap-10 lg:grid-cols-2">
         <div>
-          <p className="text-muted">
+          <p className="text-base leading-7 text-muted sm:text-lg">
             I am open to Full Stack Developer, MERN Stack Developer, and
             AI-enabled development opportunities. Feel free to connect with me.
           </p>
-          <ul className="mt-6 space-y-3 text-sm">
+          <ul className="mt-6 space-y-4 text-base sm:text-lg">
             <li className="flex items-center gap-3">
-              <MapPin size={16} className="text-accent" />
+              <MapPin size={18} className="shrink-0 text-accent" />
               {profile.location}
             </li>
             {links.map(([Icon, label, href]) => (
               <li key={label} className="flex items-center gap-3">
-                <Icon size={16} className="text-accent" />
+                <Icon size={18} className="shrink-0 text-accent" />
                 {href ? (
                   <a
                     href={href}
@@ -123,7 +123,7 @@ export default function Contact() {
           {field("message", "Message")}
           <button
             type="submit"
-            className="btn-primary"
+            className="btn-primary text-base"
             disabled={status === "sending"}
           >
             <Send size={15} />
@@ -131,7 +131,7 @@ export default function Contact() {
           </button>
           <p
             aria-live="polite"
-            className={`text-sm ${status === "ok" ? "text-green-400" : "text-red-400"}`}
+            className={`text-base ${status === "ok" ? "text-green-400" : "text-red-400"}`}
           >
             {status === "ok" && "Message sent. I will reply soon."}
             {status === "error" &&
