@@ -36,7 +36,7 @@ export const experience = [
     ],
   },
   {
-    role: "Freelance Frontend Developer – Project Support",
+    role: "Freelance MERN stack Developer – Project Support",
     period: "January 2025 – November 2026",
     points: [
       "Assisted in developing frontend features for freelance web projects.",
