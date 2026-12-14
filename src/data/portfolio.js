@@ -1,9 +1,14 @@
 // Edit links and content here. Leave a URL as '' to disable that button.
 export const profile = {
-  name: 'Ramya K', title: 'Full Stack Developer | MERN Stack | AI Integration',
-  email: 'psramlok@gmail.com', location: 'Chennai, Tamil Nadu, India',
-  resume: '/Resume.pdf', photo: '/profile1.png', about: 'I am a passionate Full Stack Developer with expertise in the MERN stack and a keen interest in AI integration. I enjoy building dynamic web applications and exploring the latest technologies to create innovative solutions.',
-}
+  name: "Ramya K",
+  title: "Full Stack Developer | MERN Stack | AI Integration",
+  email: "psramlok@gmail.com",
+  location: "Chennai, Tamil Nadu, India",
+  resume: "/RAMYA_AI_MERN_RESUME.pdf",
+  photo: "/profile1.png",
+  about:
+    "I am a passionate Full Stack Developer with expertise in the MERN stack and a keen interest in AI integration. I enjoy building dynamic web applications and exploring the latest technologies to create innovative solutions.",
+};
 export const social = {
   github: "https://github.com/ramyalok",
   linkedin: "https://www.linkedin.com/in/ramya-kannan-345533237",
